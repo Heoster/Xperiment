@@ -13,5 +13,9 @@ Render's free Web Services require an open HTTP port and automatically spin down
 
 ## Project Structure
 
-
-Write it here
+```text
+.
+├── Dockerfile   # Installs Lightpanda + Node.js and runs start.sh
+├── server.js    # HTTP health check server (and optional scraping/CDP API)
+├── start.sh     # Starts Lightpanda (9222) and server.js ($PORT)
+└── README.md
